@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="vi" data-role="social">
+<head>
+<meta charset="utf-8">
+<title>Minh Ánh, CTV Social & Community</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Mùa bánh bao cho Play Together VNG: lịch chín ngày, ba bài viết kèm poster, kịch bản clip và cách trả lời bình luận.">
+<meta property="og:title" content="Minh Ánh, CTV Social & Community">
+<meta property="og:description" content="Mùa bánh bao cho Play Together VNG: lịch chín ngày, ba bài viết kèm poster, kịch bản clip và cách trả lời bình luận.">
+<meta property="og:url" content="https://anhmiying.github.io/social/">
+<meta property="og:image" content="https://anhmiying.github.io/social/img/og-social.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#2ec0de">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/social/img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Paytone+One&display=swap">
+  <script type="module" crossorigin src="/social/assets/index-itXT79bw.js"></script>
+  <link rel="stylesheet" crossorigin href="/social/assets/index-y-XXVC_J.css">
+</head>
+<body class="intro">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-map" viewBox="0 0 24 24"><path d="M3 6.5 9 4l6 2.5L21 4v13.5L15 20l-6-2.5L3 20zM9 4v13.5M15 6.5V20"/></symbol>
+<symbol id="i-read" viewBox="0 0 24 24"><path d="M5 4h14v16H5zM8.5 8.5h7M8.5 12h7M8.5 15.5h4"/></symbol>
+<symbol id="i-sound" viewBox="0 0 24 24"><path d="M4 9.5h3.5L12 5.5v13l-4.500-4H4zM15.500 9a4 4 0 0 1 0 6M18 6.500a8 8 0 0 1 0 11"/></symbol>
+<symbol id="i-mute" viewBox="0 0 24 24"><path d="M4 9.500h3.500L12 5.500v13l-4.500-4H4zM16 9.500l5 5M21 9.500l-5 5"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.500l4.500 4.500L19 7.500"/></symbol>
+</defs></svg>
+
+<div id="game">
+  <canvas id="c" aria-label="Hòn đảo 3D. Mọi nội dung trên đảo đều có trong bản đọc nhanh."></canvas>
+  <div id="tags"></div>
+
+  <div id="hero">
+    <h1>Đảo <br>Minh Ánh</h1>
+    <p id="lead">Xin chào, mình là Lê Thị Minh Ánh. Mình thích chơi Play Together nên mượn ý tưởng của game, cùng AI dựng trang này để ứng tuyển <b>CTV Social & Community</b>.</p>
+    <div class="row">
+      <button class="btn big" id="start" type="button">Bắt đầu</button>
+      <button class="btn white" id="quick" type="button">Đọc nhanh</button>
+    </div>
+  </div>
+
+  <div id="hud" hidden>
+    <div class="card me"><img src="/social/img/avatar.png" alt="" width="60" height="60"><div><b>Minh Ánh</b><span>Tiếng Trung Thương mại, UEF</span></div></div>
+    <div class="card quest"><b id="qt">Ba bước</b><ol id="quest"></ol></div>
+    <nav class="tools" aria-label="Công cụ">
+      <button type="button" id="b-map"><svg><use href="#i-map"/></svg><span>Toàn cảnh</span></button>
+      <button type="button" id="b-read"><svg><use href="#i-read"/></svg><span>Đọc nhanh</span></button>
+      <button type="button" id="b-snd" aria-pressed="false"><svg><use href="#i-sound"/></svg><span>Âm thanh</span></button>
+    </nav>
+    <div id="joy" aria-hidden="true"><i></i></div>
+    <button id="act" type="button" hidden><span>Xem</span></button>
+    <button id="leave" class="btn white" type="button" hidden>Rời cầu câu</button>
+    <button id="mini" type="button" aria-label="Nhìn cả đảo từ trên cao"><canvas width="240" height="240"></canvas></button>
+    <div id="coach" hidden><div><span id="co-k"></span><b id="co-t"></b></div><button class="btn" id="co-go" type="button">Đi tới đó</button></div>
+    <p id="tip" role="status" hidden></p>
+    <p id="help"></p>
+  </div>
+</div>
+
+<main id="doc">
+<header class="top"><a href="#s-nha" class="logo">Minh Ánh</a><nav class="scroll"><a href="#s-w1">Lịch tuần</a><a href="#s-w2">Bài mẫu</a><a href="#s-w3">Clip, bình luận</a><a href="#s-nghe">Kinh nghiệm</a><a href="#s-thu">Liên hệ, CV</a></nav><button class="btn" id="back" type="button">Lên đảo</button></header>
+
+<section id="s-nha" class="sec" data-c="coral">
+  <div class="in two">
+    <div>
+      <h2>Lê Thị Minh Ánh</h2>
+      <p class="big">Sinh viên năm 2 ngành Tiếng Trung Thương mại, Đại học Kinh tế - Tài chính TP.HCM. Đại sứ Sinh viên Google 2026.</p>
+      <p class="for">Ứng tuyển CTV Social & Community, Play Together VNG.</p>
+      <p>Từ tháng 9/2025 đến tháng 7/2026, mình đi qua ba công việc: gọi điện tư vấn bất động sản, viết nội dung cho ZaloPay, rồi thực tập marketing ở Hanwha Life. Việc đầu tiên là telesales, nên mình quen nghe người lạ nói.</p>
+      <p>Hồi dịch mình chơi Play Together hơn một năm, mê nhất là câu cá và leo rank. Giờ mình muốn viết bài và trả lời bình luận cho chính cộng đồng mình từng ở trong đó.</p>
+      <p>Mình hay ghé VNG Campus và rất mong được vào làm việc tại VNG.</p>
+      <dl class="avail"><div><dt>Hiện tại</dt><dd>Làm part-time</dd></div><div><dt>Sau Tết</dt><dd>3 ngày mỗi tuần, trọn ngày tại văn phòng</dd></div></dl>
+    </div>
+    <figure class="photo"><img src="/social/img/minh-anh.jpg" alt="Minh Ánh đeo kính, tóc đen dài, áo thun xám nhạt" width="640" height="640"></figure>
+  </div>
+</section>
+
+<section id="s-w1" class="sec work" data-c="blue">
+  <div class="in">
+    <p class="for">Bài tự đề xuất cho vị trí CTV Social & Community, Play Together VNG</p>
+    <h2>Mùa bánh bao</h2>
+    <p class="big">Chín ngày nội dung cho cuộc thi khoe bánh bao trong game, từ lúc mở sáng 9/1 đến tối cuối cùng 17/1/2027.</p>
+    <div id="week"></div>
+    <p class="note">Giờ đăng là giả định theo lúc học sinh tan học, sẽ chỉnh theo số liệu của page.</p>
+    <p class="src">Lịch sự kiện theo <a href="https://playtogether.vnggames.com/tin-tuc/tin-tuc/chi-tiet-ban-cap-nhat-2-35-ngay-28-12-2026.html">thông báo bản cập nhật 2.35</a>. Bài viết và hình là bản mẫu, chưa từng đăng trên kênh của game.</p>
+  </div>
+</section>
+<section id="s-w2" class="sec work" data-c="blue">
+  <div class="in">
+    <h2>Ba bài đăng làm sẵn</h2>
+    <p class="big">Ba kiểu bài khác nhau: mở màn, kéo bình luận và chọn phe.</p>
+    <div class="posts">
+      <article><img src="/social/img/post-1.jpg" alt="Poster chiếc bánh bao có mặt cười trên bục, chữ Bánh bao ai đắt nhất đảo?" width="864" height="1080" loading="lazy"><p>Bánh bao của bạn giá bao nhiêu?</p><p>Cuộc thi khoe bánh bao đắt giá nhất mở trong game từ 7:00 ngày 9/1 đến 6:59 sáng 18/1.</p><p>Thi trong game xong nhớ khoe ảnh ở đây nữa nha. Bánh rẻ mà chuyện hay thì thứ Năm tụi mình đăng lại. (Bình luận không tính là dự thi.)</p></article>
+      <article><img src="/social/img/post-2.jpg" alt="Poster người tuyết nấp sau bụi cây, chữ Thấy bé nào chưa?" width="864" height="1080" loading="lazy"><p>Người tuyết trốn khắp đảo Kaia rồi, bạn tìm được mấy bé?</p><p>Tìm đủ là rước được thú cưỡi Người Tuyết Nhún Nhảy, hạn tới 6:59 sáng 28/1.</p><p>Bí chỗ nào thì chụp chỗ đó thả xuống đây, ai biết chỉ giúp nha. Tối thứ Tư tụi mình đi tìm theo bình luận nhiều tim nhất.</p></article>
+      <article><img src="/social/img/post-3.jpg" alt="Poster hai phe bánh bao, chữ Để dành hay Khoe liền?" width="864" height="1080" loading="lazy"><p>Bạn phe nào?</p><p>Phe khoe liền: có bánh đẹp là phải khoe ngay. Phe để dành: đợi tối 17/1 mới tung ra cho cả đảo hết hồn.</p><p>Bình luận tên phe, rồi tag đứa bạn chắc chắn ở phe kia.</p></article>
+    </div>
+
+  </div>
+</section>
+<section id="s-w3" class="sec work" data-c="blue">
+  <div class="in">
+    <h2>Clip và bình luận</h2>
+    <p class="big">Quay gì trong 20 giây, và nói gì khi người chơi đang bực.</p>
+    <div class="withclip">
+      <figure class="clipv"><video src="/social/clip/di-hoi-gia-banh-bao.mp4" poster="/social/clip/bia.jpg" width="720" height="1280" controls playsinline preload="none"></video><figcaption>Bản dựng nháp 3D, làm cùng AI để duyệt nhịp cắt và lời thoại. Bản đăng thật sẽ quay trong game.</figcaption></figure>
+      <div><h3>Đi hỏi giá bánh bao, 20 giây</h3>
+        <ol class="clip"><li><b>0 đến 2</b>Cận cảnh bánh bao. Chữ: "Cái này bao nhiêu?"</li><li><b>2 đến 8</b>Chạy đi hỏi ba người ở quảng trường, mỗi người trả một giá.</li><li><b>8 đến 14</b>Giá nhảy dần, cắt theo nhịp nhạc.</li><li><b>14 đến 18</b>Người cuối lắc đầu: "Không bán. Bạn thân tặng."</li><li><b>18 đến 20</b>Về lại bánh bao. Chữ: "Còn bánh của bạn?"</li></ol></div>
+    </div>
+    <h3>Khi bình luận nóng lên</h3>
+    <dl class="chat wide2"><dt>Sao mình không thấy sự kiện?</dt><dd>Bạn đang tìm sự kiện nào nè? Khoe bánh bao mở từ 7:00 ngày 9/1, còn người tuyết mở từ 7/1 nha. Đúng giờ rồi mà chưa thấy thì bạn cập nhật lên bản 2.35 rồi vào lại giúp mình.</dd><dt>Có người lừa lấy đồ của mình!</dt><dd>Mình đọc mà buồn theo luôn. Bạn giữ ảnh chụp đoạn chat với tên nhân vật bên kia, gửi vào mục hỗ trợ trong game nha. Page không bao giờ hỏi mật khẩu hay mã OTP, ai hỏi là giả đó.</dd></dl>
+
+  </div>
+</section>
+
+
+
+
+<section id="s-nghe" class="sec" data-c="green">
+  <div class="in">
+    <h2>Mình đã làm gì</h2>
+    <div class="jobs">
+      <article data-j="hw"><h3>Hanwha Life</h3><p class="when">Thực tập sinh Marketing, 4/2026 đến 7/2026</p><p>Thiết kế slide và tài liệu truyền thông nội bộ theo đúng nhận diện thương hiệu. Hỗ trợ thu thập dữ liệu, nghiên cứu thị trường và góp ý tưởng nội dung cho chiến dịch.</p></article>
+      <article data-j="zp"><h3>ZaloPay</h3><p class="when">CTV nội dung, 11/2025 đến 2/2026</p><p>Viết bài mạng xã hội quảng bá tính năng và ưu đãi, viết lại thông điệp cho gọn và dễ hiểu.</p><p class="tie">ZaloPay cũng là đối tác chiến lược của Play Together VNG Creator Awards 2026, <a href="https://kenh14.vn/bung-no-cong-dong-play-together-vng-vinh-danh-nhung-nha-sang-tao-noi-dung-xuat-sac-tai-creator-awards-2026-215261225161800599.chn">theo Kenh14</a>.</p></article>
+      <article data-j="rj"><h3>Bất động sản RJK</h3><p class="when">Telesales, 9/2025 đến 11/2025</p><p>Trực tiếp tư vấn, lắng nghe và ghi lại điều khách hàng thật sự băn khoăn. Đây là chỗ mình học cách nói chuyện với người đang bận.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="s-google" class="sec" data-c="yellow">
+  <div class="in">
+    <div class="two">
+      <div>
+        <h2>Đại sứ Sinh viên Google</h2>
+        <p class="big">Mùa 1, năm 2026. Xây dựng cộng đồng sinh viên công nghệ, tổ chức workshop và hỗ trợ các chiến dịch truyền thông.</p>
+        <h3>Talkshow "AI có thể thay thế sáng tạo?"</h3>
+        <p>Sáng 12/9/2026 tại Trường Đại học Công nghệ Thông tin, ĐHQG TP.HCM. Mình tham gia với vai trò <b>Đại sứ kết nối</b>.</p>
+        <p>Đây là phần kinh nghiệm gần nhất với vị trí Social & Community: rủ người lạ tới, rồi giữ cho nhóm còn nói chuyện với nhau.</p>
+      </div>
+      <figure class="poster tall"><img src="/social/img/gsa-chung-nhan.jpg" alt="Minh Ánh cầm chứng nhận Đại sứ Sinh viên Google, Mùa 1 năm 2026" width="900" height="1080" loading="lazy"><figcaption>Nhận chứng nhận từ Google Việt Nam</figcaption></figure>
+    </div>
+    <div class="shots">
+      <figure class="poster"><img src="/social/img/talkshow.jpg" alt="Poster talkshow AI có thể thay thế sáng tạo, có ảnh và tên Minh Ánh với vai trò Đại sứ kết nối" width="900" height="900" loading="lazy"><figcaption>Poster talkshow ngày 12/9/2026</figcaption></figure>
+      <figure class="poster"><img src="/social/img/gsa-uef.jpg" alt="Nhóm Đại sứ Sinh viên Google chụp chung tại UEF, mỗi người cầm một chứng nhận" width="1200" height="800" loading="lazy"><figcaption>Cùng các đại sứ tại UEF. Mình ở hàng trước, thứ hai từ trái sang.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="s-ca" class="sec" data-c="sea">
+  <div class="in"><h2>Giỏ cá kỹ năng</h2><p class="big">Hồi dịch mình chơi Play Together hơn một năm, mê nhất là câu cá và leo rank. Nên đảo của mình phải có cầu câu. Mỗi con cá là một kỹ năng.</p><div id="fish"></div></div>
+</section>
+
+<section id="s-thu" class="sec" data-c="coral">
+  <div class="in">
+    <h2>Gửi thư cho mình</h2>
+    <p class="big"><a href="mailto:anhlethiminh06@gmail.com">anhlethiminh06@gmail.com</a></p>
+    <p><a href="https://www.linkedin.com/in/minhanh2007/">linkedin.com/in/minhanh2007</a></p>
+    <h3>Lịch mình làm được</h3>
+    <dl class="avail"><div><dt>Hiện tại</dt><dd>Làm part-time</dd></div><div><dt>Sau Tết</dt><dd>3 ngày mỗi tuần, trọn ngày tại văn phòng</dd></div></dl>
+    <p><a class="btn" href="/social/cv/CV_Le-Thi-Minh-Anh_Social.pdf" target="_blank">Tải CV</a></p>
+    <p class="note">Nhân vật, đồ vật và hình ảnh trên đảo được dựng riêng cho trang này, không dùng tài sản của game. Trang web, hình 3D và bản nháp nội dung có sự hỗ trợ của AI (Claude). Đây là portfolio cá nhân, không phải trang của VNG hay Haegin.</p>
+  </div>
+</section>
+</main>
+
+<dialog id="dlg" aria-label="Nội dung trạm"><button class="x" type="button" aria-label="Đóng"><svg><use href="#i-x"/></svg></button><div id="slot"></div><div id="next"></div></dialog>
+<dialog id="card" aria-labelledby="fn"><button class="x" type="button" aria-label="Đóng và rời cầu câu"><svg><use href="#i-x"/></svg></button><div id="fc"></div></dialog>
+</body>
+</html>
